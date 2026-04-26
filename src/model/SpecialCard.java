@@ -17,7 +17,7 @@ public class SpecialCard extends BaseCard {
         setFare(1950.0);
     }
 
-    // IMPLEMENTACIÓN DE POLIMORFISMO [1].
+    // IMPLEMENTACIÓN DE POLIMORFISMO
     // Define cómo cobra el viaje una tarjeta especial aplicando el descuento.
 
     @Override

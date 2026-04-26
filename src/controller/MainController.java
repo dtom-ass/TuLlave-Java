@@ -85,7 +85,7 @@ public class MainController {
                         break;
                     case 2:
                         view.clear();
-                        // Aplicacion de POLIMORFISMO: se cobra segun el tipo de tarjeta [3].
+                        // Aplicacion de POLIMORFISMO: se cobra segun el tipo de tarjeta
                         if (card.getBalance() >= card.getFare()) {
                             card.payTrip();
                             view.displayPaymentInfo(card);

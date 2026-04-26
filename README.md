@@ -20,18 +20,12 @@ Encapsulamiento: Los atributos sensibles (como balance e userId) son privados y 
 4. Estructura del Proyecto
 El código está organizado profesionalmente separando el código fuente de los archivos compilados:
 TULLAVE - PROJECT/
-├── src/                      <-- Código Fuente (.java) 
-│   ├── controller/           
-│   │   └── MainController.java
-│   ├── model/                
-│   │   ├── BaseCard.java
-│   │   ├── PersonalizedCard.java
-│   │   ├── SpecialCard.java
-│   │   └── SubsidizedCard.java
-│   ├── view/                 
-│   │   └── ConsoleView.java
-│   └── Main.java             <-- Punto de entrada del sistema 
-└── bin/                      <-- Bytecode compilado (.class) 
+├── src/               # Todo el código fuente (.java)
+│   ├── controller/    # Cerebro del sistema
+│   ├── model/         # Lógica y datos
+│   ├── view/          # Interfaz ASCII estéticamente alineada
+│   └── Main.java      # Interruptor de encendido
+└── bin/               # Archivos compilados (.class)
 
 --------------------------------------------------------------------------------
 5. Características Técnicas Destacadas
@@ -43,6 +37,10 @@ Gestión de Usuarios: Implementa un contador dinámico para asignar IDs únicos 
 
 --------------------------------------------------------------------------------
 6. Instrucciones de Ejecución
+Cómo probarlo
+Clona el repositorio.
+Abre la carpeta en VS Code.
+Ejecuta Main.java.
 Compilación: Desde la raíz del proyecto, compilar los archivos asegurando que el destino sea la carpeta bin.
 Ejecución: Iniciar el programa ejecutando la clase Main.
 Uso:
