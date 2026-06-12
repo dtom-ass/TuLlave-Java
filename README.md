@@ -1,51 +1,24 @@
-Sistema de Transporte Tu Llave
-Proyecto de Programación Orientada a Objetos (POO)
-Este proyecto es una simulación robusta del sistema de recaudo de transporte público de Bogotá, desarrollado bajo el paradigma de Programación Orientada a Objetos y siguiendo el patrón de arquitectura MVC (Modelo-Vista-Controlador).
-1. Contexto del Sistema
-El software permite la gestión de diferentes tipos de tarjetas de transporte, simulando operaciones reales como recarga de saldo, consulta de estado de cuenta y validación de pasajes con tarifas diferenciales según el perfil del usuario.
+# Sistema de Transporte Tu Llave
 
---------------------------------------------------------------------------------
-2. Arquitectura de Software (Patrón MVC)
-Modelo (model): Contiene la "comida" (la lógica de negocio). Define la estructura de los datos y las reglas de las tarjetas.
-Vista (view): Actúa como el "mesero". Se encarga exclusivamente de la presentación estética en consola mediante bloques ASCII y no realiza cálculos.
-Controlador (controller): Es el "chef". Recibe las órdenes del usuario a través del teclado, coordina al modelo y le indica a la vista qué mostrar.
+Aplicación desarrollada en Java que simula el sistema de recaudo de transporte público de Bogotá. El proyecto permite gestionar diferentes tipos de tarjetas de transporte, realizar recargas de saldo, consultar información de usuarios y validar viajes aplicando reglas tarifarias según el perfil del pasajero.
 
---------------------------------------------------------------------------------
-3. Pilares de POO Aplicados
-Herencia (extends): Se utiliza una clase abstracta BaseCard que sirve como molde para PersonalizedCard, SpecialCard y SubsidizedCard, evitando la duplicación de código.
-Polimorfismo Dinámico (@Override): El método payTrip() está definido en la clase padre pero cada tarjeta hija lo implementa de forma distinta (tarifa estándar de $3500 vs tarifa subsidiada de $1950), permitiendo que el controlador ejecute la acción correcta sin conocer el tipo exacto de tarjeta.
-Encapsulamiento: Los atributos sensibles (como balance e userId) son privados y solo se acceden o modifican a través de métodos seguros get y set.
+El sistema fue desarrollado aplicando principios de Programación Orientada a Objetos (POO) y una arquitectura MVC (Modelo-Vista-Controlador), con el objetivo de mantener una separación clara entre la lógica de negocio, la interacción con el usuario y el control de las operaciones.
 
---------------------------------------------------------------------------------
-4. Estructura del Proyecto
-El código está organizado profesionalmente separando el código fuente de los archivos compilados:
-TULLAVE - PROJECT/
-├── src/               # Todo el código fuente (.java)
-│   ├── controller/    # Cerebro del sistema
-│   ├── model/         # Lógica y datos
-│   ├── view/          # Interfaz ASCII estéticamente alineada
-│   └── Main.java      # Interruptor de encendido
-└── bin/               # Archivos compilados (.class)
+## Tecnologías y Conceptos Aplicados
 
---------------------------------------------------------------------------------
-5. Características Técnicas Destacadas
-Interfaz Estética y Alineación
-La vista utiliza el método System.out.printf con formatos específicos como $%-24.2f. Esto garantiza que los bloques de texto en la terminal sean perfectamente cuadrados, alineando los bordes ASCII sin importar la longitud del nombre del usuario o el monto del saldo.
-Lógica de Simulación
-Validación de Saldo: El sistema impide el pago de viajes si el saldo es inferior al costo del pasaje.
-Gestión de Usuarios: Implementa un contador dinámico para asignar IDs únicos a cada nueva tarjeta creada.
+* Java
+* Programación Orientada a Objetos (POO)
+* Arquitectura MVC
+* Herencia
+* Polimorfismo
+* Encapsulamiento
+* Clases abstractas
+* Git y GitHub
 
---------------------------------------------------------------------------------
-6. Instrucciones de Ejecución
-Cómo probarlo
-Clona el repositorio.
-Abre la carpeta en VS Code.
-Ejecuta Main.java.
-Compilación: Desde la raíz del proyecto, compilar los archivos asegurando que el destino sea la carpeta bin.
-Ejecución: Iniciar el programa ejecutando la clase Main.
-Uso:
-Seleccione el tipo de tarjeta inicial (Personalizada, Subsidiada o Especial).
-Navegue por el menú principal para realizar recargas o validar pasajes.
-Utilice la opción 0 para cerrar el sistema de forma segura.
---------------------------------------------------------------------------------
-Desarrollado para: Clase de POO de Ingeniería de Sistemas, - UNIMINUTO.
+## Funcionalidades Principales
+
+* Creación y gestión de diferentes tipos de tarjetas de transporte.
+* Recarga y consulta de saldo.
+* Validación de viajes con tarifas diferenciadas.
+* Asignación automática de identificadores únicos para cada usuario.
+* Validación de reglas de negocio relacionadas con el uso de las tarjetas.
